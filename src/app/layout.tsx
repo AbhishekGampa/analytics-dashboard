@@ -1,11 +1,15 @@
 import "./globals.css";
 import { Inter } from "next/font/google";
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({
+  subsets: ["latin"],
+  display: "swap",
+  fallback: ["system-ui", "arial"],
+});
 
 export const metadata = {
-  title: "Test Task App",
-  description: "Next.js application",
+  title: "Analytics Dashboard",
+  description: "Interactive dashboard for analytics and monitoring",
 };
 
 export default function RootLayout({
