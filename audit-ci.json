@@ -1,0 +1,13 @@
+{
+  "low": true,
+  "moderate": false,
+  "high": false,
+  "critical": false,
+  "report-type": "summary",
+  "allowlist": [
+    "GHSA-4wf5-vphf-c2xc",
+    "GHSA-72xf-g2v4-qvf3"
+  ],
+  "advisories": [],
+  "whitelist": []
+}

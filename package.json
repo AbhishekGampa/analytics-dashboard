@@ -6,7 +6,15 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "lint:fix": "next lint --fix",
+    "test": "echo 'No tests specified' && exit 0",
+    "test:watch": "echo 'No tests specified' && exit 0",
+    "test:coverage": "echo 'No tests specified' && exit 0",
+    "docker:build": "docker build -t analytics-dashboard .",
+    "docker:run": "docker run -p 3000:3000 analytics-dashboard",
+    "docker:dev": "docker-compose --profile dev up",
+    "docker:prod": "docker-compose --profile production up"
   },
   "dependencies": {
     "autoprefixer": "^10.4.21",
